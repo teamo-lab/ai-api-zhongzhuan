@@ -95,3 +95,5 @@ gemini --model gemini-4-argon
 ---
 
 本仓库由 TeamoRouter 团队维护，示例代码以 MIT 协议开源。
+
+- [俄语指南：Claude Code / Codex CLI / Gemini 4 俄罗斯卢布接入](https://github.com/teamo-lab/claude-code-codex-russia)
